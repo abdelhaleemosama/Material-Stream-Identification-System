@@ -1,0 +1,51 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+.venv/
+env/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_convert/
+
+# VS Code
+.vscode/
+.history/
+
+# MacOS
+.DS_Store
+
+# Model artifacts
+*.h5
+*.hdf5
+*.ckpt
+checkpoint/
+saved_model/
+
+# Outputs
+logs/
+outputs/
+runs/
+*.log
+
+# Data & features
+features_*.npy
+*.pkl
+*.joblib
+
+# TF/keras cache
+keras_metadata.pb
+*.pbtxt
+
+
+*dataset*
+*.csv
+*.zip
+*.pdf
+*.idea
